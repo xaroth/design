@@ -7,21 +7,21 @@ allowBuilds:
   '@parcel/watcher': true
 
 catalog:
-  '@storybook/addon-a11y': 10.6.7
-  '@storybook/addon-docs': 10.6.7
-  '@storybook/react-vite': 10.6.7
-  '@types/node': ^24.19.2
+  '@storybook/addon-a11y': 10.6.9
+  '@storybook/addon-docs': 10.6.9
+  '@storybook/react-vite': 10.6.9
+  '@types/node': ^24.19.4
   '@types/react': ^19
   '@types/react-dom': ^19
   '@vitejs/plugin-react': ^6.3.0
-  astro: ^7.4.12
+  astro: ^7.4.13
   react: 19.3.1
   react-dom: 19.3.1
   sass: ^1.108.2
-  storybook: 10.6.7
+  storybook: 10.6.9
   typescript: 6.0.2
-  vite: ^8.3.8
-  vitest: 5.1.0
+  vite: ^8.4.0
+  vitest: 5.1.2
 
 minimumReleaseAgeExclude:
   - astro@7.3.5
