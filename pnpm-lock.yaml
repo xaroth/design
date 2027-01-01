@@ -219,8 +219,8 @@ importers:
         specifier: ^5.3.1
         version: 5.3.1
       '@fontsource-variable/sofia-sans':
-        specifier: ^5.3.1
-        version: 5.3.1
+        specifier: ^6.0.0
+        version: 6.0.0
       '@fontsource/alegreya-sans':
         specifier: ^5.3.1
         version: 5.3.1
@@ -902,8 +902,8 @@ packages:
   '@fontsource-variable/saira@5.3.1':
     resolution: {integrity: sha512-bryeUeS7jdNZqt70K0DuigSiZorfhnBtpCdR0gAgBlf1eOYUYwGA3gJVpQHoKRXj/rwv5KWKrlDU+r7YmNcOng==}
 
-  '@fontsource-variable/sofia-sans@5.3.1':
-    resolution: {integrity: sha512-qjgEQNQ1HWPF43WRbzQ76zElXdy1wOmQTOE/yVR1Ako+O+NFp0cVZcEW6yUqsrSkrmkYHgniJI/ijTKZw9uQsQ==}
+  '@fontsource-variable/sofia-sans@6.0.0':
+    resolution: {integrity: sha512-7kKGeGHo5G6UldDBR0lgQ1DQKLRevh4ZfyMJetU85D+COhSg/ioyD6cNLg32lnohe5VHugK1Ib9+OQRsAskJGw==}
 
   '@fontsource/alegreya-sans@5.3.1':
     resolution: {integrity: sha512-EH/iPckWBdlqaMAmm3nnr8JSa/7uFQ+3SzEpSM9ATPz7tHI06Ik4NPkYS/U3c7SpS3GAU3LBR6i4qADLPnChKg==}
@@ -4920,7 +4920,7 @@ snapshots:
 
   '@fontsource-variable/saira@5.3.1': {}
 
-  '@fontsource-variable/sofia-sans@5.3.1': {}
+  '@fontsource-variable/sofia-sans@6.0.0': {}
 
   '@fontsource/alegreya-sans@5.3.1': {}
 
